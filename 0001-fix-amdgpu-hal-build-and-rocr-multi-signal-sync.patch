@@ -1,5 +1,5 @@
 diff --git a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/host_queue.c b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/host_queue.c
-index eddef6d2e..5239098f0 100644
+index eddef6d2ec..5239098f00 100644
 --- a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/host_queue.c
 +++ b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/host_queue.c
 @@ -611,46 +611,12 @@ static void iree_hal_amdgpu_host_queue_wait_idle_before_teardown(
@@ -124,7 +124,7 @@ index eddef6d2e..5239098f0 100644
        }
  
 diff --git a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/aql_ring.c b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/aql_ring.c
-index 39248361c..608724a2a 100644
+index 39248361c9..608724a2a9 100644
 --- a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/aql_ring.c
 +++ b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/aql_ring.c
 @@ -13,11 +13,18 @@ iree_status_t iree_hal_amdgpu_query_aql_queue_execution_mode(
@@ -152,7 +152,7 @@ index 39248361c..608724a2a 100644
        pm4_emulation ? IREE_HAL_AMDGPU_AQL_QUEUE_EXECUTION_MODE_PM4_EMULATED
                      : IREE_HAL_AMDGPU_AQL_QUEUE_EXECUTION_MODE_NATIVE;
 diff --git a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/libaqlprofile.c b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/libaqlprofile.c
-index be4be02bc..dcc9f6f45 100644
+index be4be02bc9..dcc9f6f453 100644
 --- a/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/libaqlprofile.c
 +++ b/hrx-system/runtime/src/iree/hal/drivers/amdgpu/util/libaqlprofile.c
 @@ -24,6 +24,7 @@ typedef enum aqlprofile_spm_decode_query_t aqlprofile_spm_decode_query_t;
@@ -179,10 +179,10 @@ index be4be02bc..dcc9f6f45 100644
  //===----------------------------------------------------------------------===//
  // Utilities
 diff --git a/hrx-system/runtime/src/iree/hal/drivers/amdxdna/allocator.c b/hrx-system/runtime/src/iree/hal/drivers/amdxdna/allocator.c
-index ad727162f..c56160dce 100644
+index dd008eb533..38b67b4933 100644
 --- a/hrx-system/runtime/src/iree/hal/drivers/amdxdna/allocator.c
 +++ b/hrx-system/runtime/src/iree/hal/drivers/amdxdna/allocator.c
-@@ -163,6 +163,17 @@ iree_hal_amdxdna_allocator_query_buffer_compatibility(
+@@ -432,6 +432,17 @@ iree_hal_amdxdna_allocator_query_buffer_compatibility(
      // HOST_ONLY BOs still fail it so callers flush/invalidate.
      required_type &=
          ~(iree_hal_amdxdna_host_local_bit | iree_hal_amdxdna_device_local_bit);
