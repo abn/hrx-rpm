@@ -98,6 +98,9 @@ mv %{buildroot}%{_libdir}/libamdhip64.so* %{buildroot}%{_libdir}/hrx/
 %{_libdir}/hrx/libamdhip64.so
 
 %changelog
+* Tue Dec 08 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 0.3.0-8
+- feat(hrx): update hrx-system to 1cd2913922 (arun.neelicattu@gmail.com)
+
 * Tue Sep 15 2026 Arun Babu Neelicattu <arun.neelicattu@gmail.com> 0.3.0-7
 - feat(hrx): update hrx-system to 2026.09.15 release
   (arun.neelicattu@gmail.com)
